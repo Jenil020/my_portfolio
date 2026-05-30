@@ -9,7 +9,7 @@ export default function Projects() {
       className="section-scroll"
       style={{ background: '#1a1a1a', padding: '6rem 0' }}
     >
-      <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 3rem' }}>
+      <div className="section-inner">
         <SectionHeader eyebrow="What I've built" title="Featured Projects" />
 
         <div style={{

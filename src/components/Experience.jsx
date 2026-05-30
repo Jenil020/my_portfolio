@@ -8,7 +8,7 @@ export default function Experience() {
       className="section-scroll"
       style={{ background: '#141414', padding: '6rem 0' }}
     >
-      <div style={{ maxWidth: '900px', margin: '0 auto', padding: '0 3rem' }}>
+      <div className="section-inner" style={{ maxWidth: '900px' }}>
         <SectionHeader eyebrow="Where I've worked" title="Experience" />
 
         {/* Timeline */}

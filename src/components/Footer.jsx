@@ -6,11 +6,11 @@ export default function Footer() {
       {/* Contact CTA Band */}
       <section
         id="contact"
+        className="footer-cta"
         style={{
           background: '#1a1a1a',
           borderTop: '1px solid rgba(255,255,255,0.05)',
           borderBottom: '1px solid rgba(255,255,255,0.05)',
-          padding: '5rem 3rem',
           textAlign: 'center',
           position: 'relative', overflow: 'hidden',
         }}
@@ -78,12 +78,8 @@ export default function Footer() {
       </section>
 
       {/* Footer bar */}
-      <footer style={{
+      <footer className="footer-bar" style={{
         background: '#141414',
-        padding: '1.75rem 3rem',
-        display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-        flexWrap: 'wrap', gap: '1rem',
-        borderTop: '1px solid rgba(255,255,255,0.05)',
       }}>
         <a href="#about" style={{
           fontFamily: "'Playfair Display', serif",

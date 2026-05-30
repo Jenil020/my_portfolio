@@ -4,12 +4,13 @@ export default function Hero() {
   return (
     <section
       id="about"
-      className="section-scroll"
+      className="section-scroll hero-section"
       style={{
         minHeight: '100vh',
-        display: 'flex', alignItems: 'center',
-        padding: '0',
-        position: 'relative', overflow: 'hidden',
+        display: 'flex',
+        alignItems: 'center',
+        position: 'relative',
+        overflow: 'hidden',
       }}
     >
       {/* Grid background */}
@@ -27,21 +28,10 @@ export default function Hero() {
       }} />
 
       {/* Full-width two-column layout */}
-      <div style={{
-        position: 'relative',
-        width: '100%',
-        display: 'grid',
-        gridTemplateColumns: '1fr 1fr',
-        gap: '0',
-        minHeight: '100vh',
-      }}>
+      <div className="hero-grid" style={{ position: 'relative', width: '100%', minHeight: '100vh' }}>
 
         {/* ── LEFT COLUMN ── */}
-        <div style={{
-          display: 'flex', flexDirection: 'column', justifyContent: 'center',
-          padding: '8rem 4rem 6rem 5rem',
-          borderRight: '1px solid rgba(255,255,255,0.05)',
-        }}>
+        <div className="hero-left">
 
 
           {/* Eyebrow */}
@@ -121,35 +111,14 @@ export default function Hero() {
         </div>
 
         {/* ── RIGHT COLUMN ── */}
-        <div style={{
-          display: 'flex', flexDirection: 'column',
-          justifyContent: 'center', alignItems: 'center',
-          padding: '0rem 5rem 6rem 4rem',
-          gap: '1rem',
-        }}>
+        <div className="hero-right">
 
           {/* Avatar ring + image */}
-          <div style={{ position: 'relative' , marginTop: '1.5rem',}}>
+          <div className="hero-avatar-group">
             {/* Outer decorative ring */}
-            <div style={{
-              width: '340px', height: '340px',
-              borderRadius: '50%',
-              border: '1px solid rgba(52,211,153,0.2)',
-              position: 'absolute',
-              top: '50%', left: '50%',
-              transform: 'translate(-50%,-50%)',
-              animation: 'spin 18s linear infinite',
-            }} />
+            <div className="hero-ring hero-ring-solid" />
             {/* Dashed orbit ring */}
-            <div style={{
-              width: '380px', height: '380px',
-              borderRadius: '50%',
-              border: '1px dashed rgba(52,211,153,0.1)',
-              position: 'absolute',
-              top: '50%', left: '50%',
-              transform: 'translate(-50%,-50%)',
-              animation: 'spin 28s linear infinite reverse',
-            }} />
+            <div className="hero-ring hero-ring-dashed" />
 
             {/* Orbit dot */}
             <div style={{
@@ -165,15 +134,7 @@ export default function Hero() {
             }} />
 
             {/* Avatar circle */}
-            <div style={{
-              width: '280px', height: '280px',
-              borderRadius: '50%',
-              border: '2px solid rgba(52,211,153,0.3)',
-              background: 'linear-gradient(135deg, #1e2e28 0%, #1a1a1a 100%)',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-              position: 'relative', overflow: 'hidden',
-              boxShadow: '0 0 60px rgba(52,211,153,0.08), inset 0 0 40px rgba(0,0,0,0.4)',
-            }}>
+            <div className="hero-avatar-inner">
               {/* Initials as placeholder — replace src with your real photo */}
               
                 <img src="/pic2.jpeg" alt="Malaviya Jenil"
@@ -183,11 +144,7 @@ export default function Hero() {
           </div>
 
           {/* Info cards below avatar */}
-          <div style={{
-            display: 'flex', flexDirection: 'column', gap: '0.75rem',
-            width: '100%', maxWidth: '320px',
-            marginTop: '3rem',
-          }}>
+          <div className="hero-info-cards">
 
             {/* Focus area cards */}
             {[

@@ -9,7 +9,7 @@ export default function Education() {
       className="section-scroll"
       style={{ background: '#141414', padding: '6rem 0' }}
     >
-      <div style={{ maxWidth: '1100px', margin: '0 auto', padding: '0 3rem' }}>
+      <div className="section-inner">
         <SectionHeader eyebrow="Academic background" title="Education" />
 
         <div style={{

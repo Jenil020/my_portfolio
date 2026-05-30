@@ -21,6 +21,7 @@ export default function Navbar() {
 
   return (
     <nav
+      className="navbar"
       style={{
         position: 'fixed', top: 0, left: 0, right: 0, zIndex: 100,
         height: '64px',
@@ -30,7 +31,6 @@ export default function Navbar() {
         transition: 'all 0.3s ease',
         display: 'flex', alignItems: 'center',
         justifyContent: 'space-between',
-        padding: '0 3rem',
       }}
     >
       {/* Logo */}
@@ -47,8 +47,7 @@ export default function Navbar() {
       </a>
 
       {/* Desktop Links */}
-      <ul style={{ display: 'flex', gap: '2.5rem', listStyle: 'none', alignItems: 'center' }}
-          className="hidden md:flex">
+      <ul className="navbar-links hidden md:flex">
         {navLinks.map(link => (
           <li key={link.href}>
             <a href={link.href} style={navLinkStyle}
