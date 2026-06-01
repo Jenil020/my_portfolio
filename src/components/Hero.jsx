@@ -128,7 +128,7 @@ export default function Hero() {
           {/* Info cards below avatar */}
           <div className="hero-info-cards">
 
-            {/* Focus area cards */}
+            {/* Focus area cards added after another*/}
             {[
               { icon: '🤖', label: 'AI & ML Engineer', sub: 'RAG · LLMs · Fine-Tuning' },
               { icon: '🌐', label: 'Full Stack (MERN)', sub: 'React · Node · MongoDB' },
