@@ -114,7 +114,7 @@ export const projects = [
     stack: ["TensorFlow", "FastAPI", "MLflow", "DVC", "Docker"],
     github: "https://github.com/Jenil020/GSM-model",
     featured: true,
-    image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&q=80",
+    image: "./pr2.jpg",
   },
   {
     icon: "🤖",
@@ -124,7 +124,7 @@ export const projects = [
     stack: ["Pretraining","Supervised Fine-tuning","Direct Preference Optimization","FastAPI"],
     github: "https://github.com/Jenil020/FinetuneGPT",
     featured: true,
-    image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&q=80",
+    image: "./pr3.jpg",
   },
   {
     icon: "🤖",
@@ -134,7 +134,7 @@ export const projects = [
     stack: ["Langchain","Llamaindex","Langgraph","qdrant","redis","FastAPI"],
     github: "https://github.com/Jenil020/Finance_agent",
     featured: true,
-    image: "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600&q=80",
+    image: "./pr4.jpeg",
   },
 ];
 

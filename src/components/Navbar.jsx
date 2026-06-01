@@ -47,7 +47,7 @@ export default function Navbar() {
       </a>
 
       {/* Desktop Links */}
-      <ul className="navbar-links hidden md:flex">
+      <ul className="navbar-links">
         {navLinks.map(link => (
           <li key={link.href}>
             <a href={link.href} style={navLinkStyle}
@@ -80,7 +80,7 @@ export default function Navbar() {
 
       {/* Mobile hamburger */}
       <button
-        className="md:hidden"
+        className="mobile-menu-btn"
         onClick={() => setMenuOpen(!menuOpen)}
         style={{ background: 'none', border: 'none', color: '#8a8a8a', cursor: 'pointer', fontSize: '1.4rem' }}
       >
